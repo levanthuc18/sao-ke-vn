@@ -1,0 +1,15 @@
+{
+  "name": "sao-ke-vn",
+  "version": "0.1.0",
+  "description": "Tạo mã VietQR, đọc sao kê ngân hàng Việt Nam (.xlsx) và dò xem khoản chuyển khoản là của ai. Không phụ thuộc thư viện nào.",
+  "keywords": ["vietqr", "napas247", "sao-ke", "bank-statement", "reconciliation", "vietnam", "xlsx"],
+  "type": "module",
+  "exports": "./src/index.js",
+  "files": ["src"],
+  "sideEffects": false,
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "author": "levanthuc18",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/levanthuc18/sao-ke-vn.git" }
+}
